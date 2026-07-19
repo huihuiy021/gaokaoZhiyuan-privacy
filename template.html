@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - 账房先生-阿财</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.8; color: #333; background: #f9fafb; }
+    .container { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+    header { text-align: center; margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid #e5e7eb; }
+    header h1 { font-size: 28px; font-weight: 700; color: #111; margin-bottom: 8px; }
+    header .date { font-size: 14px; color: #6b7280; }
+    .lang-switch { position: fixed; top: 16px; right: 20px; z-index: 100; display: flex; gap: 4px; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .lang-switch a { display: inline-block; padding: 6px 14px; border-radius: 6px; text-decoration: none; font-size: 14px; font-weight: 500; color: #6b7280; transition: all 0.15s; }
+    .lang-switch a.active { background: #111; color: #fff; }
+    .lang-switch a:hover:not(.active) { background: #f3f4f6; color: #111; }
+    h2 { font-size: 20px; font-weight: 600; color: #111; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid #f3f4f6; }
+    p { margin-bottom: 16px; }
+    ul { margin: 0 0 16px 24px; }
+    li { margin-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 24px; font-size: 14px; }
+    th, td { padding: 10px 14px; text-align: left; border: 1px solid #e5e7eb; }
+    th { background: #f9fafb; font-weight: 600; color: #374151; }
+    td { color: #4b5563; }
+    strong { color: #111; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact { background: #f0f7ff; border: 1px solid #dbeafe; border-radius: 12px; padding: 20px; margin-top: 32px; }
+    .contact h2 { margin-top: 0; border: none; padding: 0; }
+    @media (max-width: 480px) {
+      .container { padding: 60px 16px 60px; }
+      header h1 { font-size: 22px; }
+      h2 { font-size: 18px; }
+      table { font-size: 13px; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="lang-switch">
+    <a href="index.html" class="active">中文</a>
+    <a href="index-en.html">English</a>
+  </div>
+
+  <div class="container">
+    <header>
+      <h1>隐私政策</h1>
+      <div class="date">最后更新：2026年6月</div>
+    </header>
+
+    <h2>概述</h2>
+    <p>账房先生-阿财（以下简称"本应用"）是一款纯客户端的记账应用。我们高度重视您的隐私。本应用<strong>不收集、不上传、不分享</strong>任何可识别您个人身份的信息。</p>
+
+    <h2>1. 我们收集哪些数据</h2>
+    <p><strong>我们不收集任何个人信息。</strong> 本应用没有服务器、没有后端，所有数据仅存储在您的设备本地和您的个人 iCloud 中。</p>
+    <p>您主动记录的数据包括：</p>
+    <ul>
+      <li>交易记录（金额、日期、备注、分类）</li>
+      <li>分类设置（名称、图标、关键词）</li>
+      <li>预算设置（金额、提醒阈值）</li>
+      <li>分账记录（成员、消费、结算信息）</li>
+    </ul>
+
+    <h2>2. 数据存储位置</h2>
+    <ul>
+      <li><strong>本地存储</strong>：所有数据默认存储在您设备的本地数据库中</li>
+      <li><strong>iCloud 同步（可选）</strong>：如果您开启了 iCloud 同步，数据会通过 Apple CloudKit 加密同步到您的 iCloud 账户，仅您自己可访问。同步完全通过 Apple 的基础设施进行，我们无法接触您的数据</li>
+    </ul>
+
+    <h2>3. 我们使用的系统功能</h2>
+    <table>
+      <thead>
+        <tr><th>功能</th><th>用途</th><th>是否必须</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>本地通知</td><td>预算提醒（仅您开启后）</td><td>否</td></tr>
+        <tr><td>iCloud</td><td>跨设备同步您的记账数据（仅您开启后）</td><td>否</td></tr>
+        <tr><td>StoreKit</td><td>内购解锁 Pro 功能</td><td>否</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. 第三方服务</h2>
+    <p>本应用<strong>不使用任何第三方统计、广告、追踪 SDK</strong>。唯一的第三方交互为 Apple 官方提供的：</p>
+    <ul>
+      <li><strong>CloudKit</strong>（iCloud 同步）— 由 Apple 直接管理</li>
+      <li><strong>StoreKit</strong>（内购）— 由 Apple 直接管理</li>
+    </ul>
+
+    <h2>5. 数据安全</h2>
+    <ul>
+      <li>您的数据存储在 iOS 系统提供的加密沙盒中</li>
+      <li>iCloud 同步时，传输和存储均经过 Apple 的端到端加密</li>
+      <li>我们无法访问您的任何数据</li>
+    </ul>
+
+    <h2>6. 您的权利</h2>
+    <p>根据《中华人民共和国个人信息保护法》及相关法规，您享有以下权利：</p>
+    <ul>
+      <li><strong>访问权</strong>：您可随时在应用内查看所有数据</li>
+      <li><strong>删除权</strong>：您可随时删除单条记录或卸载应用以彻底清除数据</li>
+      <li><strong>控制权</strong>：您可在系统设置中随时关闭通知、iCloud 同步</li>
+    </ul>
+
+    <h2>7. 未成年人</h2>
+    <p>本应用不面向 13 岁以下未成年人，我们不会故意收集未成年人信息。</p>
+
+    <h2>8. 政策更新</h2>
+    <p>如本政策有重大变更，我们将通过应用更新通知您。</p>
+
+    <div class="contact">
+      <h2>9. 联系我们</h2>
+      <p>如有疑问，请通过邮箱联系：<a href="mailto:huihuiy@gmail.com">huihuiy@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
